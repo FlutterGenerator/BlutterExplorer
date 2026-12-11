@@ -1,6 +1,6 @@
 # Blutter Explorer 1.0
 
-[![Blutter Explorer Build](https://github.com/FlutterGenerator/AppInfo/actions/workflows/build-apk.yml/badge.svg)](https://github.com/FlutterGenerator/BlutterExplorer/actions/workflows/build-apk.yml)
+[![Blutter Explorer Build](https://github.com/FlutterGenerator/BlutterExplorer/actions/workflows/build-apk.yml/badge.svg)](https://github.com/FlutterGenerator/BlutterExplorer/actions/workflows/build-apk.yml)
 
 [![License Info](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat-square)](https://github.com/FlutterGenerator/BlutterExplorer/blob/main/LICENSE)
 
