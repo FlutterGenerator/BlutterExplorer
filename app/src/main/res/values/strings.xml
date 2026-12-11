@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blutter Explorer</string>
+    <string name="open_outzip">Open out.zip</string>
+    <string name="bookmarks">★ Bookmarks</string>
+    <string name="menu_dots">⋮</string>
+    <string name="search_hint">Search, 0xaddress or 0xA 0xB (range)</string>
+    <string name="find">Find</string>
+
+    <string-array name="search_types">
+        <item>Functions</item>
+        <item>Lines / pool</item>
+        <item>Code</item>
+        <item>Objects</item>
+    </string-array>
+</resources>

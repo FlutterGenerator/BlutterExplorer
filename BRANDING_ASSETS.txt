@@ -1,0 +1,8 @@
+Blutter Explorer branding assets
+- Launcher icon: mipmap-mdpi through mipmap-xxxhdpi/ic_launcher.png
+- Adaptive launcher icon: mipmap-anydpi-v26/ic_launcher.xml
+- Round launcher icon: ic_launcher_round
+- Foreground artwork: drawable/ic_launcher_foreground.png
+- Full logo artwork: drawable/blutter_logo.png
+Palette: deep navy #06122F, electric blue #087BFF, cyan #00D8FF.
+App label: Blutter Explorer.

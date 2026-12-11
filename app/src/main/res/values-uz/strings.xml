@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blutter Explorer</string>
+    <string name="open_outzip">out.zip faylini oching</string>
+    <string name="bookmarks">★ Xatcho‘plar</string>
+    <string name="menu_dots">⋮</string>
+    <string name="search_hint">Qidiruv, 0x-manzil yoki 0xA 0xB (oraliq)</string>
+    <string name="find">Topish</string>
+
+    <string-array name="search_types">
+        <item>Funksiyalar</item>
+        <item>Chiziqlar / pool</item>
+        <item>Kod</item>
+        <item>Ob\'ektlar</item>
+    </string-array>
+</resources>

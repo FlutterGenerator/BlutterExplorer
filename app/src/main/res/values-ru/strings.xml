@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blutter Explorer</string>
+    <string name="open_outzip">Открыть out.zip</string>
+    <string name="bookmarks">★ Закладки</string>
+    <string name="menu_dots">⋮</string>
+    <string name="search_hint">Поиск, 0xадрес или 0xA 0xB (диапазон)</string>
+    <string name="find">Найти</string>
+
+    <string-array name="search_types">
+        <item>Функции</item>
+        <item>Строки / pool</item>
+        <item>Код</item>
+        <item>Объекты</item>
+    </string-array>
+</resources>
